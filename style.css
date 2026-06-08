@@ -1,0 +1,356 @@
+/* --- Сброс стилей и базовые настройки --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #8a8a8a;
+    background-color: #f9f9f9;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+/* --- Ограничивающий контейнер контента --- */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* --- Шапка сайта --- */
+.header {
+    background-color: #1a1a1a;
+    padding: 26px 0;
+    border-bottom: 1px solid #111;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #f9f9f9;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-list a {
+    color: #757575;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    color: #ffffff;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* --- Главный баннер (Hero) --- */
+.hero {
+    background-color: #0fbdcc;
+    color: #ffffff;
+    padding: 90px 0;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 44px;
+    font-weight: 300;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+/* Кнопки-стрелки */
+.arrow-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+/* --- Промо-блок (Разделенный на Серый и Бордовый) --- */
+.promo {
+    background-color: #362d2d; /* Сброс основного фона родителя */
+    width: 100%;
+}
+
+.promo-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2/3 площади серые, 1/3 бордовая */
+    min-height: 110px;
+}
+
+/* Левая серая часть */
+.promo-left-gray {
+    background-color: #211d1d; /* Серый цвет панели */
+    display: flex;
+    justify-content: flex-end; /* Выравнивание контента по внутренней сетке */
+    align-items: center;
+}
+
+/* Контейнер для текста, чтобы он оставался в рамках основного ограничителя .container */
+.promo-text-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    padding: 0 40px;
+    margin-right: 0; /* Прижимаем к правому краю левой половины */
+}
+
+.promo-text {
+    font-size: 22px;
+    font-weight: 300;
+    color: #f6eeee;
+    letter-spacing: -0.5px;
+}
+
+/* Правая бордовая часть */
+.promo-right-burgundy {
+    background-color: #76174a; /* Бордовый цвет правой трети */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 40px; /* Отступ равен падингу контейнера */
+}
+
+/* --- Сетка изображений (Галерея) --- */
+.media-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #ffffff;
+}
+
+.media-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Первый блок в галерее (для стрелки) */
+.item-arrow {
+    background-color: #7801b9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+}
+
+/* 3-я стрелка */
+.gallery-arrow {
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Основной текстовый контент --- */
+.main-content {
+    padding: 80px 0 100px 0;
+    background-color: #ffffff;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.main-brand-title {
+    color: #00a59b;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+.content-column p {
+    font-size: 14px;
+    color: #8a8a8a;
+    margin-bottom: 24px;
+    text-align: justify;
+}
+
+.content-column-secondary {
+    padding-top: 58px;
+}
+
+/* --- Системные SVG иконки --- */
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: middle;
+}
+
+.icon-menu {
+    width: 22px;
+    height: 22px;
+}
+
+.icon-arrow {
+    width: 24px;
+    height: 24px;
+}
+
+/* ------------------------------------------------
+   АДАПТИВНЫЕ МЕДИА-ЗАПРОСЫ
+------------------------------------------------ */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .promo-text {
+        font-size: 18px;
+    }
+
+    .promo-text-wrapper {
+        padding: 0 30px;
+    }
+
+    .promo-right-burgundy {
+        padding-left: 30px;
+    }
+
+    .media-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .item-arrow {
+        display: none;
+    }
+    
+    .content-column-secondary {
+        padding-top: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .logo {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-list {
+        display: none; 
+    }
+
+    .hero-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .hero-action {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    /* Мобильный вид промо-блока (переходит в вертикальный стек) */
+    .promo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .promo-left-gray {
+        padding: 30px 0;
+    }
+
+    .promo-text-wrapper {
+        padding: 0 20px;
+    }
+
+    .promo-right-burgundy {
+        padding: 20px;
+        justify-content: flex-start;
+    }
+
+    .media-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .item-arrow {
+        display: flex;
+        min-height: 140px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .content-column-secondary {
+        padding-top: 0;
+    }
+
+    .main-brand-title {
+        margin-bottom: 20px;
+    }
+}
